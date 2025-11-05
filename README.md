@@ -17,8 +17,11 @@ name VARCHAR(50), email VARCHAR(100),
 message TEXT );
 
 g.	SHOW TABLES
+
 h.	EXIT
+
 i.	Cd /var/www/html
+
 j.	Hostname -i
 
 Gitbash:
