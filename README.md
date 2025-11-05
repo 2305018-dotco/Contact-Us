@@ -2,14 +2,20 @@
 1.	Create repository Contact-Us
 2.	VM Command:
 a.	sudo apt install apache2 php libapache2-mod-php mysql-server php-mysql -y
+
 b.	sudo mysql -u root -p
+
 c.	CREATE DATABASE web_project;
+
 d.	SHOW DATABASES
+
 e.	USE web_project;
+
 f.	CREATE TABLE contacts(
 Id INT AUTO_INCREMENT PRIMARY KEY,
 name VARCHAR(50), email VARCHAR(100),
 message TEXT );
+
 g.	SHOW TABLES
 h.	EXIT
 i.	Cd /var/www/html
